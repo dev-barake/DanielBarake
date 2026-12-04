@@ -95,7 +95,7 @@ export const Contact = () => {
             Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can work together.
           </p>
         </div>
-        <div className="grid lg:grid-cols-2  gap-12 max-w-5xl mx-auto">
+        <div className="grid w-full min-w-0 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
             <div className="glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
                 <form action="" onSubmit={handleSubmit} className="space-y-6">
                     <div>
@@ -170,12 +170,13 @@ export const Contact = () => {
                                 <item.icon className="w-5 h-5 text-primary"/>
 
                                 </div>
-                                <div className="text-sm text-muted-foreground">
-                                    {item.label}
-
-                                </div>
-                                <div className="font-medium">
-                                    {item.value}
+                                <div className="min-w-0 flex-1">
+                                    <div className="text-sm text-muted-foreground">
+                                        {item.label}
+                                    </div>
+                                    <div className="font-medium break-words">
+                                        {item.value}
+                                    </div>
                                 </div>
 
                             </a>

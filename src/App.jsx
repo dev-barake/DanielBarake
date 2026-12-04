@@ -6,6 +6,8 @@ import {Experience} from "@/sections/Experience";
 import {Testimonials} from "@/sections/Testimonials";
 import {Contact} from "@/sections/Contact";
 import { Footer } from "@/layouts/Footer";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
   
@@ -24,7 +26,8 @@ function App() {
 
       </main>
       <Footer/>
-  
+      <Analytics />
+      <SpeedInsights />
     </div>
   );
   
