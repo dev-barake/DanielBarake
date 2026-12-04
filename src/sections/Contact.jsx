@@ -70,14 +70,14 @@ export const Contact = () => {
 
 
   return (
-    <section id="contact" className="py-32 relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-full">
+    <section id="contact" className="w-full max-w-full py-32 relative overflow-x-clip overflow-y-hidden">
+      <div className="absolute inset-0 w-full h-full pointer-events-none">
         {/* background glows */}
         <div className="absolute top-1/4 left-1/4  w-96 h-96 bg-primary/5 rounded-full blur-3xl"/>
         <div className="absolute bottom-1/4 right-1/4  w-64 h-64 bg-heghlight/5 rounded-full blur-3xl "/>
       </div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container w-full max-w-full mx-auto px-6 relative z-10">
 
             {/* Section header */}
         <div className="text-center w-full max-w-3xl mx-auto mb-16">
@@ -95,9 +95,9 @@ export const Contact = () => {
             Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can work together.
           </p>
         </div>
-        <div className="grid w-full min-w-0 max-w-2xl lg:max-w-5xl mx-auto lg:grid-cols-2 gap-12">
-            <div className="w-full min-w-0 glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
-                <form action="" onSubmit={handleSubmit} className="space-y-6">
+        <div className="grid grid-cols-1 w-full min-w-0 max-w-2xl lg:max-w-5xl mx-auto lg:grid-cols-2 gap-12">
+            <div className="w-full min-w-0 max-w-full glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
+                <form action="" onSubmit={handleSubmit} className="w-full min-w-0 space-y-6">
                     <div>
                         <label htmlFor="name" className="block text-sm font-medium mb-2">Name</label>
                         <input 
@@ -153,7 +153,7 @@ export const Contact = () => {
                 </form>
             </div>
             {/* contact info */}
-            <div className="space-y-6 animate-fade-in animation-delay-400">
+            <div className="w-full min-w-0 max-w-full space-y-6 animate-fade-in animation-delay-400">
                 <div className="w-full min-w-0 glass rounded-3xl p-8">
                     <h3 className="text-xl font-semibold mb-6">
                         Contact Information
@@ -163,7 +163,7 @@ export const Contact = () => {
                             <a 
                                 href={item.href} 
                                 key={itemIndex}
-                                className="flex items-center gap-4 p-4 rounded-xl hover:bg-surface transition-colors"
+                                className="flex w-full min-w-0 items-center gap-4 p-4 rounded-xl hover:bg-surface transition-colors"
                             >
                                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
 
