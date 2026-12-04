@@ -80,7 +80,7 @@ export const Contact = () => {
       <div className="container mx-auto px-6 relative z-10">
 
             {/* Section header */}
-        <div className="text-center max-w-3xl mb-16">
+        <div className="text-center w-full max-w-3xl mx-auto mb-16">
           <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase aminate-fade-in">
            Get In Touch
           </span>
@@ -95,8 +95,8 @@ export const Contact = () => {
             Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can work together.
           </p>
         </div>
-        <div className="grid w-full min-w-0 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
-            <div className="glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
+        <div className="grid w-full min-w-0 max-w-2xl lg:max-w-5xl mx-auto lg:grid-cols-2 gap-12">
+            <div className="w-full min-w-0 glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
                 <form action="" onSubmit={handleSubmit} className="space-y-6">
                     <div>
                         <label htmlFor="name" className="block text-sm font-medium mb-2">Name</label>
@@ -154,7 +154,7 @@ export const Contact = () => {
             </div>
             {/* contact info */}
             <div className="space-y-6 animate-fade-in animation-delay-400">
-                <div className="glass rounded-3xl p-8">
+                <div className="w-full min-w-0 glass rounded-3xl p-8">
                     <h3 className="text-xl font-semibold mb-6">
                         Contact Information
                     </h3>
@@ -187,7 +187,7 @@ export const Contact = () => {
                 </div>
 
                 {/* Availability Cardd */}
-                <div className="glass rounded-3xl p-8 border border-primary/30">
+                <div className="w-full min-w-0 glass rounded-3xl p-8 border border-primary/30">
                     <div className="flex items-center gap-3 mb-4">
                         <span className="w-3 h-3 bg-green-500 rounded-full animate-pulse"/>
                         <span className="font-medium">Currently Available</span>
